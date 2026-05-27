@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "/Users/nomad/Development/flutter/packages/flutter_tools/gradle/src/main/groovy/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/nomad/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/nomad/StudioProjects/vqramn/android/app/.cxx/RelWithDebInfo/3w523i43/arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/nomad/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/nomad/StudioProjects/vqramn/android/app/.cxx/RelWithDebInfo/3w523i43/arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}

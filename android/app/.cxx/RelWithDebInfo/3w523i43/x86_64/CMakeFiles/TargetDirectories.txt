@@ -1,0 +1,2 @@
+/Users/nomad/StudioProjects/vqramn/android/app/.cxx/RelWithDebInfo/3w523i43/x86_64/CMakeFiles/edit_cache.dir
+/Users/nomad/StudioProjects/vqramn/android/app/.cxx/RelWithDebInfo/3w523i43/x86_64/CMakeFiles/rebuild_cache.dir

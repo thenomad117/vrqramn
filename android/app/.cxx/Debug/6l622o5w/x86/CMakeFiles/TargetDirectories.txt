@@ -1,0 +1,2 @@
+/Users/nomad/StudioProjects/vqramn/android/app/.cxx/Debug/6l622o5w/x86/CMakeFiles/edit_cache.dir
+/Users/nomad/StudioProjects/vqramn/android/app/.cxx/Debug/6l622o5w/x86/CMakeFiles/rebuild_cache.dir
